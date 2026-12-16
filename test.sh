@@ -26,7 +26,7 @@ echo "[2/3] Compiling test suite..."
 
 echo "[3/3] Running JUnit 5 tests..."
 "$JAVA_BIN" -jar lib/junit-platform-console-standalone-1.10.2.jar execute \
-    --class-path "build:build/test" \
+    --class-path "build:build/test:res:lib/sqlite-jdbc-3.51.1.0.jar:lib/mysql-connector-j-9.5.0.jar" \
     --scan-class-path \
     --details=tree
 
